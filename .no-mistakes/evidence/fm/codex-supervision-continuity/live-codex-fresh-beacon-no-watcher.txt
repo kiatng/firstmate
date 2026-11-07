@@ -1,0 +1,78 @@
+OpenAI Codex v0.167.0
+--------
+workdir: {run-worktree}
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, /tmp/fm-lab.zd8ECu]
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a1b59d-9aca-7280-8fc3-456be041f25f
+--------
+user
+Run exactly this shell command once and reply only with its full verbatim output: { bin/fm-harness.sh; echo ---; bin/fm-guard.sh; echo "rc=$?"; echo ---; bin/fm-guard.sh; echo "rc=$?"; } 2>&1
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Completed
+hook: SessionStart Failed
+hook: SessionStart Failed
+exec
+/usr/bin/bash -lc '{ bin/fm-harness.sh; echo ---; bin/fm-guard.sh; echo "rc=$?"; echo ---; bin/fm-guard.sh; echo "rc=$?"; } 2>&1' in {run-worktree}
+ succeeded in 732ms:
+codex
+---
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no live watcher process holds this home lock (last beat: 6s ago).
+●  The foreground checkpoint watcher is not running; that alone does not show this turn has ended.
+●  If this turn is still handling a wake a checkpoint returned, finish handling and acknowledging it, then start the next checkpoint in this same turn.
+●  If the turn already ended with a final response, supervision has lapsed and must be repaired.
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+rc=0
+---
+WARNING: watcher still down (same stale episode; last beat: 6s ago, grace 300s) - full banner already printed this episode.
+If this turn is still handling a wake a checkpoint returned, finish handling and acknowledging it, then start the next checkpoint in this same turn.
+rc=0
+
+codex
+codex
+---
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no live watcher process holds this home lock (last beat: 6s ago).
+●  The foreground checkpoint watcher is not running; that alone does not show this turn has ended.
+●  If this turn is still handling a wake a checkpoint returned, finish handling and acknowledging it, then start the next checkpoint in this same turn.
+●  If the turn already ended with a final response, supervision has lapsed and must be repaired.
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+rc=0
+---
+WARNING: watcher still down (same stale episode; last beat: 6s ago, grace 300s) - full banner already printed this episode.
+If this turn is still handling a wake a checkpoint returned, finish handling and acknowledging it, then start the next checkpoint in this same turn.
+rc=0
+tokens used
+13,982
+codex
+---
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no live watcher process holds this home lock (last beat: 6s ago).
+●  The foreground checkpoint watcher is not running; that alone does not show this turn has ended.
+●  If this turn is still handling a wake a checkpoint returned, finish handling and acknowledging it, then start the next checkpoint in this same turn.
+●  If the turn already ended with a final response, supervision has lapsed and must be repaired.
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+rc=0
+---
+WARNING: watcher still down (same stale episode; last beat: 6s ago, grace 300s) - full banner already printed this episode.
+If this turn is still handling a wake a checkpoint returned, finish handling and acknowledging it, then start the next checkpoint in this same turn.
+rc=0
+codex-exit=0
