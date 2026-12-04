@@ -1,0 +1,59 @@
+Standalone disposable primary source tree matches the target tree
+cbc144a4d10423ce24a027ce383de95bae95ec8b
+cbc144a4d10423ce24a027ce383de95bae95ec8b
+
+Native Claude before outbound handover
+{"schema":"fm-primary-ready.v1","home":".handover-live.Gwuugk/native-home","observed_at":"2026-12-04T06:18:44Z","lock":{"state":"held","pid":357466,"live_harness":true},"wake_consumer":{"state":"healthy","reason":"supervised","beacon_age_seconds":0},"posture":{"state":"present"},"can_receive":true}
+epoch=1 owner_pid=366271 outcome=arming updated_at=1796365105 owner_session_id=313ff280-8808-48f5-96d2-db7091f61740 claude_session=313ff280-8808-48f5-96d2-db7091f61740
+ 357466 Sl+  claude
+ 367074 S    bash
+ 367897 S    bash
+ 368115 S    bash
+
+Claude gave the helm to Grok and ended the turn read-only
+lock: held by live harness pid 357647
+❯ /handover --to acting
+
+  Ran 1 shell command
+
+● Captain, the helm now belongs to the acting session. It should run its session-start
+  command once, after its attend command reports that the helm is its. This session stays
+  open but read-only, and it won't run or repair supervision.
+  ⎿  Stop says: FIRSTMATE SUPERVISION IS OWNED BY ANOTHER LIVE SESSION: this read-only
+     session cannot and should not arm or repair the watcher (lock owner pid 357647).
+     Allowing this turn to end safely; the owning session must restore supervision.
+
+✻ Baked for 9s · done 2:18 PM
+
+
+
+
+─────────────────────────────────────────────────────────────────────────────────────────────
+❯
+Previous Claude host, arm and watcher still running (empty means none)
+
+Native Claude skill tool results
+handed helm to acting pid 357647
+helm is yours (pid 357466); run bin/fm-session-start.sh
+lock acquired: harness pid 357466
+
+Native Claude after handback and Stop
+{"schema":"fm-primary-ready.v1","home":".handover-live.Gwuugk/native-home","observed_at":"2026-12-04T06:20:52Z","lock":{"state":"held","pid":357466,"live_harness":true},"wake_consumer":{"state":"healthy","reason":"supervised","beacon_age_seconds":13},"posture":{"state":"present"},"can_receive":true}
+epoch=2 owner_pid=436821 outcome=arming updated_at=1796365222 owner_session_id=313ff280-8808-48f5-96d2-db7091f61740 claude_session=313ff280-8808-48f5-96d2-db7091f61740
+Watcher before outbound transfer: 368115
+New watcher after return: 438688
+ 357466 Sl+  claude
+ 357647 Sl+  grok
+ 436821 Ss   bash
+ 437805 S    bash
+ 438609 S    bash
+ 438688 S    bash
+❯ /handover attend primary
+
+  Ran 3 shell commands
+
+● Captain, this session has the helm back and is running as primary. The startup check came
+  back clean, with no pending notifications or decisions. Monitoring will start on its own
+  when this turn ends. The acting session stays open but read-only.
+
+✻ Baked for 1m 2s · done 2:20 PM

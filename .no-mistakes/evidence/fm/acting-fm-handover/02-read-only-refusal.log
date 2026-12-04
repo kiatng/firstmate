@@ -1,0 +1,5 @@
+home: {run-worktree}/.handover-live.Gwuugk/home
+lock: {run-worktree}/.handover-live.Gwuugk/home/state/.lock
+error: this session does not hold the helm
+exit=1
+lock: held by live harness pid 4091212

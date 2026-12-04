@@ -1,0 +1,31 @@
+Before handback
+{"schema":"fm-primary-ready.v1","home":".handover-live.Gwuugk/home","observed_at":"2026-12-04T06:07:40Z","lock":{"state":"held","pid":4082195,"live_harness":true},"wake_consumer":{"state":"healthy","reason":"supervised","beacon_age_seconds":3},"posture":{"state":"present"},"can_receive":true}
+pid=4091212
+wait_pid=2280
+  37562 S    bash bin/fm-supervision-host.sh park
+  39330 S    bash ./bin/fm-watch-arm.sh
+  40018 S    bash ./bin/fm-watch.sh
+
+At first observed Claude ownership after handback
+{"schema":"fm-primary-ready.v1","home":".handover-live.Gwuugk/home","observed_at":"2026-12-04T06:08:11Z","lock":{"state":"held","pid":4091212,"live_harness":true},"wake_consumer":{"state":"healthy","reason":"supervised","beacon_age_seconds":2},"posture":{"state":"present"},"can_receive":true}
+Original Grok host, arm and watcher still running (empty means none)
+.supervision-host absent
+.watch.lock absent
+.branch-eligible-owner absent
+home: {run-worktree}/.handover-live.Gwuugk/home
+lock: {run-worktree}/.handover-live.Gwuugk/home/state/.lock
+watcher: none running
+handed helm to primary pid 4091212
+exit=0
+home: {run-worktree}/.handover-live.Gwuugk/home
+lock: {run-worktree}/.handover-live.Gwuugk/home/state/.lock
+error: this session does not hold the helm
+exit=1
+
+Claude waiter and startup
+helm is yours (pid 4091212); run bin/fm-session-start.sh
+lock acquired: harness pid 4091212
+SUPERVISION OPERATING INSTRUCTIONS - primary harness: claude
+lock: held by live harness pid 4091212
+4091212 claude
+4082195 grok

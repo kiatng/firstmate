@@ -1,0 +1,31 @@
+Before transfer
+lock: held by live harness pid 4091212
+Named Grok waiter
+pid=4082195
+wait_pid=4159614
+
+Claude transfer result
+home: {run-worktree}/.handover-live.Gwuugk/home
+lock: {run-worktree}/.handover-live.Gwuugk/home/state/.lock
+watcher: none running
+handed helm to acting pid 4082195
+
+Grok transfer and startup
+home: {run-worktree}/.handover-live.Gwuugk/home
+lock: {run-worktree}/.handover-live.Gwuugk/home/state/.lock
+helm is yours (pid 4082195); run bin/fm-session-start.sh
+lock acquired: harness pid 4082195
+SUPERVISION OPERATING INSTRUCTIONS - primary harness: grok
+lock: held by live harness pid 4082195
+4091212 claude
+4082195 grok
+The pending wake queue is byte-identical after transfer.
+1796364323	1	check	inbox:1796364323-N1gZph	check: captain inbox note 1796364323-N1gZph - Synthetic pending note for the lab handover
+
+Former holder startup refusal
+error: another live firstmate session holds the lock (pid 4082195); operate read-only until resolved
+●  error: another live firstmate session holds the lock (pid 4082195); operate read-only until resolved
+This session did not acquire the fleet lock. Stay read-only: do not arm,
+drain, spawn, steer, merge, or repair fleet state from here. Only a session
+with verified fleet-lock ownership may perform mutable follow-up.
+lock: held by live harness pid 4082195

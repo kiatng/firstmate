@@ -1,0 +1,12 @@
+pid=4082195
+wait_pid=4144466
+4082195 grok
+4144466 bash
+Sent SIGTERM to the registered attendance command, pid 4144466
+Canceled attendance record disappeared.
+Exit code 1
+home: {run-worktree}/.handover-live.Gwuugk/home
+lock: {run-worktree}/.handover-live.Gwuugk/home/state/.lock
+error: no session is waiting under that name
+4082195 grok
+lock: held by live harness pid 4091212
